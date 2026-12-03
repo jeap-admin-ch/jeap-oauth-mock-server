@@ -6,7 +6,7 @@ import ch.admin.bit.jeap.oauth.mock.server.login.CustomLoginController;
 import com.nimbusds.jwt.JWTClaimsSet;
 import io.restassured.path.json.JsonPath;
 import io.restassured.response.Response;
-import org.apache.http.HttpHeaders;
+import org.springframework.http.HttpHeaders;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.context.SpringBootTest;

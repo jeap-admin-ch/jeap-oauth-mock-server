@@ -1,7 +1,7 @@
 package ch.admin.bit.jeap.oauth.mock.server;
 
 import ch.admin.bit.jeap.oauth.mock.server.login.CustomLoginController;
-import org.apache.http.HttpHeaders;
+import org.springframework.http.HttpHeaders;
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 import org.springframework.test.context.ActiveProfiles;

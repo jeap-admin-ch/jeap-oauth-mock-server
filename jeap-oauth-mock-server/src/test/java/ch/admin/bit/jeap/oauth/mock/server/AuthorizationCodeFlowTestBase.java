@@ -7,7 +7,7 @@ import io.restassured.filter.cookie.CookieFilter;
 import io.restassured.response.Response;
 import io.restassured.specification.RequestSpecification;
 import lombok.SneakyThrows;
-import org.apache.http.HttpHeaders;
+import org.springframework.http.HttpHeaders;
 import org.junit.jupiter.api.BeforeEach;
 import org.springframework.boot.test.web.server.LocalServerPort;
 import org.springframework.http.MediaType;
@@ -84,7 +84,7 @@ class AuthorizationCodeFlowTestBase {
         MessageDigest md = MessageDigest.getInstance("SHA-256");
         md.update(bytes, 0, bytes.length);
         byte[] digest = md.digest();
-        return org.apache.commons.codec.binary.Base64.encodeBase64URLSafeString(digest);
+        return Base64.getUrlEncoder().withoutPadding().encodeToString(digest);
     }
 
     private String startOAuthFlow(String codeChallenge, String clientId, Set<String> additionalScopes) {

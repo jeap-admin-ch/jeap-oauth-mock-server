@@ -7,6 +7,12 @@ to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [12.0.0] - 2026-12-03
 
+### Changed
+
+- Tests adapted to REST Assured 7, which no longer brings Apache HttpClient 4: Spring's `HttpHeaders` and the JDK's
+  `Base64` instead of Apache HttpClient and Commons Codec, `json-path-gpath` and `xml-path-gpath` instead of the
+  relocated `json-path` and `xml-path`
+
 ### Dependencies
 - **ch.admin.bit.jeap:jeap-spring-boot-parent**: 41.46.0 → 42.0.0 (major)
 
